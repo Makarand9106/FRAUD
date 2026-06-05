@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/makarandkulkarni/Desktop/MEGA_PROJECT/fraud-engine/build/cmake_install.cmake",
+		"/Users/makarandkulkarni/Desktop/MEGA_PROJECT/fraud-engine/build/_deps/nlohmann_json-build/cmake_install.cmake",
+		"/Users/makarandkulkarni/Desktop/MEGA_PROJECT/fraud-engine/build/_deps/cpp_httplib-build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
